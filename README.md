@@ -4,6 +4,10 @@
   I'm a Computer Engineering student at UFRGS, in Brazil.<br>
   I like understanding how things work under the hood, so I spend my time<br>
   writing C and digging into math, physics, Arduino and circuits.<br><br>
+</p>​
+
+<p align="center">
+  <img src="profile-card.svg" alt="lucaspitana neofetch card" />
 </p>
 
 <h3 align="center">Get in touch</h3>
@@ -16,10 +20,6 @@
   <a href="mailto:SEU_EMAIL@exemplo.com">lprocha@inf.ufrgs.br</a><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" align="center" />&nbsp;&nbsp;&nbsp
   <a href="https://www.linkedin.com/in/SEU_LINKEDIN">linkedin.com/in/lucaspitana</a>
-</p>​
-
-<p align="center">
-  <img src="profile-card.svg" alt="lucaspitana neofetch card" />
 </p>
 
 <p align="center">
