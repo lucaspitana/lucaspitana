@@ -3,7 +3,7 @@
 <p align="center">
   I'm a Computer Engineering student at UFRGS, in Brazil.<br>
   I like understanding how things work under the hood, so I spend my time<br>
-  writing C and digging into math, physics, Arduino and circuits.<br><br>
+  writing C and digging into math, physics, Arduino and circuits.<br>
 </p>​
 
 <p align="center">
