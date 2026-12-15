@@ -13,6 +13,7 @@
   I like understanding how things work under the hood, so I spend my time<br>
   writing C, building a platformer game with raylib,<br>
   and digging into math, physics, Arduino and circuits.
+  
 </p>
 
 <pre>
