@@ -7,12 +7,9 @@
 </p>
 
 <pre>
-$ cat about.txt
-Computer engineering student @ UFRGS, Brazil.
-Writing C, building a platformer with raylib.
-Into math, physics, Arduino and circuits.
-$ ls ~/learning
-C/  git/  data-structures/  computer-architecture/  linear-algebra/
+$ ./contact --github
+github.com/lucaspitana
+www.linkedin.com/in/lucaspitana/
 </pre>​
 
 <p align="center"><code>$ exit 0</code></p>
