@@ -1,4 +1,4 @@
-<h1 align="left">> Lucas Pitana Rocha/<h1>
+<h1 align="left">> Lucas Pitana Rocha<h1>
 <br>
 
 <p align="center">
