@@ -1,4 +1,6 @@
 <h1 align="left">> Lucas Pitana Rocha</h1>
+<hr>
+<br>
 
 <p align="center">
   <img src="terminal.svg" alt="lucaspitana neofetch card" />
