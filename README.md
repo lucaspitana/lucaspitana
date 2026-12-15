@@ -19,7 +19,7 @@
   <img src="https://cdn.simpleicons.org/gmail/4CC9F0" width="18" height="18" align="center" />&nbsp;&nbsp;&nbsp
   <a href="mailto:lprocha@inf.ufrgs.br">lprocha@inf.ufrgs.br</a><br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" align="center" />&nbsp;&nbsp;&nbsp
-  <a href="linkedin.com/in/lucaspitana">linkedin.com/in/lucaspitana</a>
+  <a href="https://linkedin.com/in/lucaspitana">linkedin.com/in/lucaspitana</a>
 </p>
 
 <p align="center">
