@@ -14,11 +14,11 @@
 
 <p align="center">
   Always up for talking about code, projects and ideas.<br><br>
-  <img src="https://cdn.simpleicons.org/github/4CC9F0" width="18" height="18" align="center" />/>&nbsp;&nbsp;&nbsp
+  <img src="https://cdn.simpleicons.org/github/4CC9F0" width="18" height="18" align="center" />&nbsp;&nbsp;&nbsp
   <a href="https://github.com/lucaspitana">github.com/lucaspitana</a><br>
-  <img src="https://cdn.simpleicons.org/gmail/4CC9F0" width="18" height="18" align="center" />/>&nbsp;&nbsp;&nbsp
+  <img src="https://cdn.simpleicons.org/gmail/4CC9F0" width="18" height="18" align="center" />&nbsp;&nbsp;&nbsp
   <a href="mailto:SEU_EMAIL@exemplo.com">lprocha@inf.ufrgs.br</a><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" align="center" />/>&nbsp;&nbsp;&nbsp
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" align="center" />&nbsp;&nbsp;&nbsp
   <a href="https://www.linkedin.com/in/SEU_LINKEDIN">linkedin.com/in/lucaspitana</a>
 </p>​
 
