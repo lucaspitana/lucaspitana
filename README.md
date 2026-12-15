@@ -7,7 +7,7 @@
 </p>​
 
 <p align="center">
-  <img src="profile-card.svg" alt="lucaspitana neofetch card" />
+  <img src="terminal.svg" alt="lucaspitana neofetch card" />
 </p>
 
 <h3 align="center">Get in touch</h3>
