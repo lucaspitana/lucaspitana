@@ -1,7 +1,7 @@
 <h1 align="left">> Lucas Pitana Rocha</h1><br>
 
 <p align="center">
-  <img src="terminal.svg" alt="lucaspitana neofetch card" />
+  <img src="neofetch-linux-mint.svg" alt="lucaspitana neofetch card" />
 </p>
 
 <h3 align="center">Get in touch</h3>
