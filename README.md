@@ -7,8 +7,7 @@
 <p align="center">
   I'm a Computer Engineering student at UFRGS, in Brazil.<br>
   I like understanding how things work under the hood, so I spend my time<br>
-  writing C, building a platformer game with raylib,<br>
-  and digging into math, physics, Arduino and circuits.<br>
+  writing C and digging into math, physics, Arduino and circuits.<br>
 </p>
 
 <pre>
