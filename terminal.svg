@@ -11,15 +11,15 @@
   <circle cx="38" cy="35" r="6" fill="#ff5f56"/>
   <circle cx="58" cy="35" r="6" fill="#ffbd2e"/>
   <circle cx="78" cy="35" r="6" fill="#27c93f"/>
-  <text x="240" y="40" text-anchor="middle" font-size="12" fill="#6b7280">lucaspitana@github: ~</text>
+  <text x="240" y="40" text-anchor="middle" font-size="12" fill="#86BE43">lucaspitana@github: ~</text>
 
   <text x="36" y="88" xml:space="preserve"><tspan fill="#4da6ff">┌──(</tspan><tspan fill="#ff4d6d" font-weight="bold">lucaspitana@github</tspan><tspan fill="#4da6ff">)-[</tspan><tspan fill="#e6e6e6">~</tspan><tspan fill="#4da6ff">]</tspan></text>
   <text x="36" y="108" xml:space="preserve"><tspan fill="#4da6ff">└─$</tspan><tspan fill="#e6e6e6"> neofetch</tspan></text>
 
-  <text x="36" y="148" font-size="16" font-weight="bold" fill="#ff4d6d">lucaspitana@github</text>
+  <text x="36" y="148" font-size="16" font-weight="bold" fill="#86BE43">lucaspitana@github</text>
   <line x1="36" y1="156" x2="214" y2="156" stroke="#ff4d6d" stroke-width="1.5"/>
 
-  <g font-weight="bold" fill="#4fc3f7">
+  <g font-weight="bold" fill="#86BE43">
     <text x="36" y="182">Role:</text>
     <text x="36" y="203">Uni:</text>
     <text x="36" y="224">Stack:</text>
