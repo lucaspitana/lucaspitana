@@ -13,15 +13,10 @@
 <h3 align="center">Get in touch</h3>
 
 <p align="center">
-  <a href="https://github.com/lucaspitana">
-    <img src="https://img.shields.io/badge/GitHub-lucaspitana-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:lprocha@inf.ufrgs.br">
-    <img src="https://img.shields.io/badge/Email-ff4d6d?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="www.linkedin.com/in/lucaspitana/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  Always up for talking about code, projects and ideas.<br><br>
+  🐙 <a href="https://github.com/lucaspitana">github.com/lucaspitana</a><br>
+  ✉️ <a href="mailto:SEU_EMAIL@exemplo.com">SEU_EMAIL@exemplo.com</a><br>
+  💼 <a href="https://www.linkedin.com/in/SEU_LINKEDIN">linkedin.com/in/SEU_LINKEDIN</a>
 </p>​
 
 <p align="center">
